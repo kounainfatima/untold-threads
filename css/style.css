@@ -1,0 +1,489 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F8F5EE;
+    color: #141414;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+}
+
+p {
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input, textarea {
+    font-family: inherit;
+}
+
+
+/* NAVIGATION BAR */
+
+header {
+    background-color: #141414;
+}
+
+.navbar {
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #C5A46D;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 0;
+}
+
+.nav-links a {
+    color: #FFFFFF;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #C5A46D;
+}
+
+
+/* HOME PAGE HERO */
+
+.hero {
+    background-color: #141414;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
+    ), url("../images/hero.avif");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 150px 20px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    background-color: #C5A46D;
+    color: #141414;
+    padding: 12px 25px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background-color: #141414;
+    color: white;
+}
+
+
+/* COLLECTIONS SECTION */
+
+.collections {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.collections h2 {
+    font-size: 36px;
+}
+
+.collection-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.collection-card {
+    background-color: white;
+    width: 350px;
+    max-width: 100%;
+    padding-bottom: 25px;
+}
+
+.collection-card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.collection-card h3 {
+    font-size: 25px;
+}
+
+.collection-card p {
+    padding: 0 15px;
+}
+
+
+/* BRAND INTRODUCTION */
+
+.brand-intro {
+    background-color: #D9CBB8;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.brand-intro h2 {
+    font-size: 36px;
+}
+
+.brand-intro p {
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+
+/* ABOUT PAGE */
+
+.about {
+    background-color: #F8F5EE;
+    text-align: center;
+    padding: 40px;
+}
+
+.about h1 {
+    font-size: 40px;
+    color: #141414;
+}
+
+.about h2 {
+    font-size: 28px;
+    color: #141414;
+}
+
+.about p {
+    font-size: 16px;
+    margin: 20px;
+}
+
+.about img {
+    width: 70%;
+    max-width: 700px;
+    margin: 20px;
+}
+
+
+/* CONTACT HERO */
+
+.contact-hero {
+    background-color: #141414;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.contact-hero h1 {
+    color: #C5A46D;
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.contact-hero p {
+    font-size: 17px;
+    margin: 5px 0;
+    color: #F8F5EE;
+}
+
+
+/* CONTACT INFORMATION */
+
+.contact-info {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.contact-info h2 {
+    font-size: 34px;
+    color: #141414;
+    margin-bottom: 10px;
+}
+
+.contact-info > p {
+    margin-bottom: 35px;
+    color: #141414;
+}
+
+.info-item {
+    display: inline-block;
+    vertical-align: top;
+    background-color: #D9CBB8;
+    width: 220px;
+    min-height: 145px;
+    padding: 25px 15px;
+    margin: 10px;
+    border-radius: 8px;
+    border: 1px solid #C5A46D;
+}
+
+.info-item h3 {
+    color: #141414;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.info-item p {
+    font-size: 14px;
+    color: #141414;
+}
+
+
+/* CONTACT FORM */
+
+.contact-form {
+    background-color: #D9CBB8;
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.contact-form h2 {
+    font-size: 34px;
+    color: #141414;
+    margin-bottom: 10px;
+}
+
+.contact-form > p {
+    color: #141414;
+    margin-bottom: 30px;
+}
+
+.contact-form form {
+    max-width: 600px;
+    margin: auto;
+    text-align: left;
+    background-color: #FFFFFF;
+    padding: 35px;
+    border-radius: 10px;
+    border: 1px solid #C5A46D;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 7px;
+    margin-top: 15px;
+    color: #141414;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #C5A46D;
+    border-radius: 5px;
+    background-color: #F8F5EE;
+    color: #141414;
+    font-size: 14px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #C5A46D;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    display: block;
+    width: 100%;
+    margin-top: 22px;
+    padding: 14px;
+    background-color: #C5A46D;
+    color: #141414;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #141414;
+    color: #FFFFFF;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background-color: #141414;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.footer h2,
+.footer h3 {
+    color: #C5A46D;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.footer p {
+    font-size: 13px;
+    color: #F8F5EE;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 100px 20px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .contact-hero h1 {
+        font-size: 36px;
+    }
+
+    .info-item {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    .contact-form form {
+        padding: 22px;
+    }
+
+    .about {
+        padding: 25px 15px;
+    }
+
+    .about img {
+        width: 100%;
+    }
+}
+
+/* FIX MEN AND WOMEN HERO SECTION */
+
+main > section:first-child {
+    display: block;
+    width: 100%;
+    padding: 60px 7%;
+    text-align: center;
+    background-color: #F8F5EE;
+}
+
+main > section:first-child img {
+    display: block;
+    width: 100%;
+    max-width: 750px;
+    height: 400px;
+    object-fit: cover;
+    margin: 0 auto 30px;
+    border: 2px solid #C5A46D;
+}
+
+main > section:first-child h2 {
+    font-size: 38px;
+    color: #141414;
+    margin-bottom: 15px;
+}
+
+main > section:first-child p {
+    color: #555555;
+    font-size: 16px;
+}
+
+/* PRODUCT CARD LAYOUT */
+
+main > section:nth-child(2) {
+    text-align: center;
+    padding: 60px 7%;
+    background-color: #D9CBB8;
+}
+
+main > section:nth-child(2) article {
+    width: 30%;
+    display: inline-block;
+    vertical-align: top;
+    margin: 1%;
+    padding: 15px;
+    background-color: #FFFFFF;
+    border: 1px solid #C5A46D;
+}
+
+main > section:nth-child(2) article img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+main > section:nth-child(2) article h3 {
+    color: #141414;
+    margin: 12px 0;
+}
+
+main > section:nth-child(2) article p {
+    color: #555555;
+    margin: 8px 0;
+}
+
+@media (max-width: 768px) {
+    main > section:nth-child(2) article {
+        width: 90%;
+        margin: 12px auto;
+    }
+}
+
+/* Hero paragraph text */
+
+main > section:first-child p {
+    color: #F8F5EE;
+}
